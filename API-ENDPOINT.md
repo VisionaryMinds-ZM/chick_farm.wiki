@@ -51,7 +51,7 @@ Response Success:
      "error": "false", 
      "message": "Added"
 }
-``
+```
 
 
 #### Get single post
