@@ -35,6 +35,25 @@ Response **Success**:
 
 ```
 
+Method **POST**
+Parameters <br />
+```
+ "username": "example",
+ "post_title": "example_tails",
+ "post_body": "Body here",
+ "post_category": "Category",
+ "post_image": "name"
+```
+Response Success:
+<br />
+```
+{
+     "error": "false", 
+     "message": "Added"
+}
+``
+
+
 #### Get single post
 url `api.chickfarm.app/forum_single` <br />
 Method **GET**
