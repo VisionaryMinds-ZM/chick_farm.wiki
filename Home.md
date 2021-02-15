@@ -1,3 +1,3 @@
 Welcome to the chick_farm wiki!
-* Coding Style
 * API Endpoint
+* [Code Style](https://github.com/VisionaryMinds-ZM/chick_farm/wiki/Coding)
